@@ -1,130 +1,70 @@
+# Aymane Khoulali
 
-<div align="center">
+Fourth-year Computer Engineering student specializing in Big Data and Artificial Intelligence at the International University of Rabat.
 
-# Hey, I'm Aymane Khoulali 👋
+I'm particularly interested in applied machine learning, natural language processing and the data systems behind them. I like figuring out where models go wrong, what they actually learn, and whether a simpler approach would have worked just as well.
 
-### Big Data & AI Student @ UIR · Machine Learning · NLP · Data Science
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Exploring+Machine+Learning+%26+Data+Science;Building+Practical+AI+Solutions;Interested+in+NLP+%26+Large+Language+Models)](https://git.io/typing-svg)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aymanekhoulali/)
-[![GitHub](https://img.shields.io/badge/GitHub-Aymane--Khoulali-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aymane-Khoulali)
-
-</div>
+[Portfolio](https://aymane-khoulali.github.io/) · [LinkedIn](https://www.linkedin.com/in/aymanekhoulali/)
 
 ---
 
-## 🧑‍💻 About Me
+## Selected work
 
-- 🎓 Fourth-year **Computer Science — Big Data & AI** student at the International University of Rabat (UIR), graduating in 2028.
-- 🧠 Interested in **Machine Learning, Data Science, NLP, and Large Language Models**.
-- ⚖️ Developed the LLM and validation components of a privacy-focused Arabic legal information extraction system during my internship at the **Moroccan Ministry of Justice**.
-- 🌍 Completed an international academic exchange at the **University of Regina, Canada**.
-- 🔍 Interested in turning machine learning concepts into practical, reliable applications.
-- 💼 Open to **Summer 2027 internships** in AI, Machine Learning, and Data Science.
+### [Arabic Legal Information Extraction](https://github.com/Aymane-Khoulali/extraction-juridique-pfa)
+**Moroccan Ministry of Justice · AI & NLP Internship**
 
----
+Extracting structured information from Arabic court decisions using OCR, locally deployed language models and rule-based extraction. The entire processing pipeline runs locally to preserve document confidentiality.
 
-## 🛠️ Tech Stack
+`Python` `Qwen2.5` `Ollama` `NLP` `OCR`
 
-### Programming Languages
+### EchoGuard
+**ReHAct 2026 · Applied Machine Learning Hackathon**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,php,html,css" alt="Programming Languages"/>
-</p>
+Can a radar distinguish someone falling from someone bending down to pick something up?
 
-**Also working with:** SQL
+I explored this problem through time-series classification, motion feature engineering and subject-independent validation.
 
-### AI, Machine Learning & Data Science
+`Python` `Machine Learning` `Time Series` `Signal Processing`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" alt="Machine Learning Technologies"/>
-</p>
+### [ComplainSense](https://github.com/Aymane-Khoulali/complainsense)
+**Financial complaint classification and intelligent routing**
 
-**Libraries:** NumPy · Pandas · Matplotlib · scikit-learn · PyTorch · TensorFlow
+Built a complaint triage system combining traditional machine learning and language models. A central question was deciding when the system should defer a decision to a human reviewer.
 
-**Areas:** Machine Learning · Deep Learning · NLP · LLMs · Prompt Engineering
+`Python` `Scikit-learn` `NLP` `LLMs`
 
-### Databases
+### [ChainTrace](https://github.com/Aymane-Khoulali/chaintrace)
+**Bitcoin transaction graph analytics**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,redis" alt="Databases"/>
-</p>
+Compared graph and relational databases across 58,097 Bitcoin transactions and 71,732 connections. Neo4j made multi-hop queries easier to express, while PostgreSQL was faster on our tested workload.
 
-### Cloud & Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=azure,aws,docker,git,github,vscode" alt="Cloud and Development Tools"/>
-</p>
-
-**Additional Tools:** Ollama · Qwen2.5 · Streamlit · Talend
+`Neo4j` `PostgreSQL` `Python` `Graph Analytics`
 
 ---
 
-## 🚀 Featured Project
+## Other projects
 
-### ⚖️ Arabic Legal Information Extraction
-
-**AI/NLP Internship Project — Moroccan Ministry of Justice | 2026**
-
-A privacy-focused document processing system that extracts structured legal information from Moroccan judicial decisions written in Arabic.
-
-The pipeline combines OCR, a locally deployed LLM, and deterministic Python validation to address the challenges of Arabic text recognition, ambiguous legal information, and LLM hallucinations.
-
-**My main contributions:**
-
-- 🧠 Deployed **Qwen2.5:7B locally via Ollama**.
-- 🔍 Developed structured information extraction for judicial documents.
-- 🛡️ Implemented deterministic validation and hallucination safeguards.
-- 📄 Extracted case numbers, judgment panel composition, rulings, and compensation information.
-- 🖥️ Co-developed a Streamlit interface demonstrating the complete pipeline.
-
-### 📊 Evaluation Highlight
-
-**10/10 correct case-number extractions** on a test corpus of 10 judicial documents using deterministic Python extraction rules.
-
-> This result applies to the evaluated corpus and does not represent guaranteed accuracy on unseen documents.
-
-**Tech Stack:** Python · Qwen2.5 · Ollama · OCR · Streamlit · JSON
-
-🔗 **[Explore the Project Repository](https://github.com/Aymane-Khoulali/extraction-juridique-pfa)**
+| Project | Focus |
+|---|---|
+| BuyerPulse | Predicting repeat purchases within 60 days |
+| [Rentique](https://github.com/Aymane-Khoulali/rentique) | Fleet management and demand forecasting |
+| [FraudLens](https://github.com/Aymane-Khoulali/fraudlens) | Cloud-based fraud analytics on Azure |
+| [ClaimShield](https://github.com/Aymane-Khoulali/claimshield) | Database security and claims management |
 
 ---
 
-## 🎓 Education & Experience
+## Technical background
 
-| Period | Institution / Organization | Experience |
-|---|---|---|
-| 2023–2028 | International University of Rabat | Computer Science — Big Data & AI |
-| Fall 2025 | University of Regina, Canada | International Academic Exchange |
-| 2026 | Moroccan Ministry of Justice | AI / NLP Engineering Intern |
-| 2025 | Taha Tijara SARL | Web Development Intern |
-| 2024 | AParTel | Cybersecurity Research Assistant Intern |
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aymane-Khoulali&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aymane-Khoulali&layout=compact&theme=github_dark&hide_border=true)
-
-</div>
+| Area | Technologies |
+|---|---|
+| Machine Learning | Scikit-learn, Pandas, NumPy |
+| Natural Language Processing | LLMs, Ollama, text classification, information extraction |
+| Data Engineering | PostgreSQL, MySQL, Neo4j, MongoDB |
+| Development | Python, Java, SQL, PHP |
+| Cloud & Tools | Azure, Docker, Git, Linux |
 
 ---
 
-## 🤝 Let's Connect
+Currently looking for an internship in applied AI, machine learning or data engineering.
 
-I'm always interested in learning, collaborating, and exploring opportunities in Artificial Intelligence and Data Science.
-
-📍 Rabat, Morocco  
-💼 [LinkedIn](https://www.linkedin.com/in/aymanekhoulali/)  
-💻 [GitHub](https://github.com/Aymane-Khoulali)
-
-<div align="center">
-
-**Thanks for visiting my profile! 🚀**
-
-</div>
+**[Explore my portfolio →](https://aymane-khoulali.github.io/)**
