@@ -42,8 +42,7 @@ At Morocco’s Ministry of Justice, I worked on extracting information from Arab
 <h3><a href="https://aymane-khoulali.github.io/#project-rentique">Rentique ↗</a></h3>
 <sub><b>Java · Hibernate · Forecasting</b></sub>
 <p>We built four-week rental forecasts into a fleet management app. When a category has too little history, the app explains why it skips the forecast.</p>
-<a href="https://aymane-khoulali.github.io/#project-rentique">Hackathon write-up ↗</a>
-</td>
+<a href="https://aymane-khoulali.github.io/#project-rentique">Project overview ↗</a></td>
 </tr>
 </table>
 
