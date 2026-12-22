@@ -24,9 +24,10 @@ At Morocco’s Ministry of Justice, I worked on extracting information from Arab
 <td width="50%" valign="top">
 <a href="https://aymane-khoulali.github.io/#project-echoguard"><img src="./ak-art/echoguard-cover-clean.webp" width="100%" alt="EchoGuard"></a>
 <h3><a href="https://aymane-khoulali.github.io/#project-echoguard">EchoGuard ↗</a></h3>
-<sub><b>Radar · Time series · ReHAct 2026</b></sub>
-<p>Can radar tell a fall from someone bending down to pick something up? I tested on people the model had never seen during training.</p>
-<a href="https://aymane-khoulali.github.io/#project-echoguard">Hackathon write-up ↗</a>
+<sub><b>FMCW Radar · MiniRocket · XGBoost</b></sub>
+<p><strong>5th place at Deep.Lab ReHAct 2026, Track 3 — 92.52% private Macro F1.</strong></p>
+<p>I investigated whether radar signals normally discarded during filtering could help distinguish falls from everyday movements. Recovering that information improved classification across unseen participants.</p>
+<a href="https://github.com/Aymane-Khoulali/echoguard">Code ↗</a>
 </td>
 </tr>
 <tr>
