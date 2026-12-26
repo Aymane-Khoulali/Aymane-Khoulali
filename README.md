@@ -32,6 +32,22 @@ At Morocco’s Ministry of Justice, I worked on extracting information from Arab
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://aymane-khoulali.github.io/#project-buyerpulse"><img src="https://aymane-khoulali.github.io/buyerpulse-cover-clean.webp" width="100%" alt="BuyerPulse"></a>
+<h3><a href="https://aymane-khoulali.github.io/#project-buyerpulse">BuyerPulse ↗</a></h3>
+<sub><b>Python · Scikit-learn · Streamlit</b></sub>
+<p>We compared ten models to predict repeat purchases within 60 days. Our stacking ensemble achieved a ROC-AUC of 0.8004 on held-out data. We also investigated which customers the model consistently missed and why.</p>
+<a href="https://github.com/Aymane-Khoulali/buyerpulse">Code ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://aymane-khoulali.github.io/#project-complainsense"><img src="https://raw.githubusercontent.com/Aymane-Khoulali/complainsense/feat/ml-llm-integration/docs/assets/complainsense-thumbnail.png" width="100%" alt="ComplainSense"></a>
+<h3><a href="https://aymane-khoulali.github.io/#project-complainsense">ComplainSense ↗</a></h3>
+<sub><b>Python · NLP · LLMs</b></sub>
+<p>We built a system that classifies financial complaints and highlights the evidence behind each prediction. One of the challenges was deciding when the system should defer a decision to a human reviewer.</p>
+<a href="https://github.com/Aymane-Khoulali/complainsense">Code ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://aymane-khoulali.github.io/#project-chaintrace"><img src="./ak-art/chaintrace-cover-clean.webp" width="100%" alt="ChainTrace"></a>
 <h3><a href="https://aymane-khoulali.github.io/#project-chaintrace">ChainTrace ↗</a></h3>
 <sub><b>Neo4j · PostgreSQL</b></sub>
@@ -47,7 +63,7 @@ At Morocco’s Ministry of Justice, I worked on extracting information from Arab
 </tr>
 </table>
 
-**More projects** · [ComplainSense](https://aymane-khoulali.github.io/#project-complainsense) · [BuyerPulse](https://aymane-khoulali.github.io/#project-buyerpulse) · [ClaimShield](https://aymane-khoulali.github.io/#project-claimshield) · [FraudLens](https://aymane-khoulali.github.io/#project-fraudlens)
+**More projects** · [ClaimShield](https://aymane-khoulali.github.io/#project-claimshield) · [FraudLens](https://aymane-khoulali.github.io/#project-fraudlens)
 
 <h2>🛠 Tools I use</h2>
 
